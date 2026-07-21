@@ -26,3 +26,10 @@ This repository contains my submission for Assignment 1 of the FlyRank Internshi
 ## Repository
 
 This repository was created for the FlyRank Internship Assignment 1.
+## Conventional Commits
+This repo uses [Conventional Commits](https://www.conventionalcommits.org/) for clear, consistent history.
+Format: `<type>(optional scope): <description>`
+Examples:
+- `feat: add initial project setup`
+- `docs: update README with setup instructions`
+- `chore: add .gitignore for Node.js`
