@@ -22,3 +22,7 @@ This repository contains my submission for Assignment 1 of the FlyRank Internshi
 1. Clone the repository.
 2. Install Node.js.
 3. Open the project in VS Code or Cursor.
+
+## Repository
+
+This repository was created for the FlyRank Internship Assignment 1.
